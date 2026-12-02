@@ -1,0 +1,15 @@
+# Replace each placeholder with your Packer AMI ID in the specified region.
+customer_profile_ami_id = "ami-REPLACE_WITH_TOKYO_CUSTOMER_PROFILE_AMI"
+account_ami_id          = "ami-REPLACE_WITH_OSAKA_ACCOUNT_AMI"
+statement_ami_id        = "ami-REPLACE_WITH_SEOUL_STATEMENT_AMI"
+
+network_cidr = "10.0.0.0/14"
+
+vpc_numbers = {
+  tokyo = 0
+  osaka = 2
+  seoul = 3
+}
+
+public_subnet_numbers  = [1, 2]
+private_subnet_numbers = [201, 202, 203]
